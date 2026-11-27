@@ -1,0 +1,16 @@
+PROMPTS.TXT - TP de Intensificación (GTA VI)
+Nombre: Lucas Buren
+
+1) LO QUE LE PEDÍ A LA IA
+- Pedido 1: "Armá una página web sobre GTA 6 con datos reales del lanzamiento, una tabla con la fuente de cada dato, tarjetas y un gráfico. Que el código sea simple para poder explicarlo."
+- Pedido 2: Le pedí a la IA que borrara de la tabla tres filas que hablaba de datos que no interesaban,Después le pregunté cómo cambiar el color, porque no me dejaba editar el archivo, y me explicó cómo abrirlo con el Bloc de notas.
+
+2) LOS 3 DATOS QUE REVISÉ CONTRA LA FUENTE
+- Dato 1: Ventas del primer día US$ 3.790M Fuente:Variety  ¿Estaba bien? si
+- Dato 2: Copias en el finde semana:42 millones  Fuente: forbes middle east(sensor tower)  ¿Estaba bien? No, la ia me dijo que las copias del primer finde semana fueron de 42 millones, inventigue y al final eran 47,8 millones 
+- Dato 3: Peso de la descarga:212gb Fuente: Deadline ¿Estaba bien? si
+
+3) LOS 3 CAMBIOS QUE HICE A MANO (sin IA)
+- Cambio 1: Cambié el color rosa (--rosa) por violeta.
+- Cambio 2: Puse mi nombre en el footer.
+- Cambio 3: Agregué una fila nueva en la tabla (Costo de desarrollo US$ 1.500 millones)
