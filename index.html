@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA VI en números</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Righteous&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  /* ===== Colores (variables para cambiarlos fácil) ===== */
+  :root {
+    --fondo: #dff3f1;
+    --tinta: #1d1b3a;
+    --violeta: #7b2cff;
+    --naranja: #ff8a3d;
+    --turquesa: #0e8f9b;
+    --blanco: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Figtree", Arial, sans-serif;
+    background: var(--fondo);
+    color: var(--tinta);
+    line-height: 1.5;
+  }
+  .contenedor { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+
+  /* ===== Encabezado ===== */
+  header { padding: 64px 0 40px; position: relative; overflow: hidden; }
+  header::before {            /* el "sol" de Vice City */
+    content: "";
+    position: absolute; right: -80px; top: -80px;
+    width: 340px; height: 340px; border-radius: 50%;
+    background: linear-gradient(180deg, var(--naranja), var(--violeta));
+  }
+  header .contenedor { position: relative; }
+  h1 {
+    font-family: "Righteous", Impact, sans-serif;
+    font-size: clamp(3rem, 12vw, 7rem);
+    line-height: 0.95; margin: 0 0 12px; letter-spacing: 1px;
+  }
+  header p { max-width: 520px; font-size: 1.15rem; margin: 0; }
+
+  h2 { font-family: "Righteous", Impact, sans-serif; font-size: 1.9rem; margin: 56px 0 16px; }
+
+  /* ===== Tarjetas ===== */
+  .tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+  .tarjeta { background: var(--blanco); border-radius: 14px; padding: 18px; border-left: 8px solid var(--rosa); }
+  .tarjeta:nth-child(even) { border-left-color: var(--turquesa); }
+  .tarjeta .numero { font-family: "Righteous", Impact, sans-serif; font-size: 2rem; display: block; }
+  .tarjeta .texto { font-size: 0.95rem; }
+
+  /* ===== Tabla ===== */
+  .tabla-caja { overflow-x: auto; background: var(--blanco); border-radius: 14px; }
+  table { border-collapse: collapse; width: 100%; min-width: 560px; }
+  th, td { text-align: left; padding: 12px 16px; border-bottom: 1px solid #e4e4ee; vertical-align: top; }
+  th { background: var(--tinta); color: var(--blanco); font-weight: 600; }
+  td a { color: var(--turquesa); }
+
+  /* ===== Gráfico de barras (hecho solo con CSS) ===== */
+  .grafico { background: var(--blanco); border-radius: 14px; padding: 20px; }
+  .barra { display: grid; grid-template-columns: 110px 1fr 56px; align-items: center; gap: 12px; margin: 10px 0; }
+  .barra .relleno { height: 26px; border-radius: 6px; background: var(--rosa); }
+  .barra:nth-child(even) .relleno { background: var(--turquesa); }
+  .barra .valor { font-weight: 600; text-align: right; }
+  .nota { font-size: 0.9rem; margin-top: 12px; }
+
+  footer { margin-top: 64px; padding: 28px 0 40px; background: var(--tinta); color: var(--blanco); }
+  footer a { color: var(--naranja); }
+
+  @media (max-width: 520px) {
+    .barra { grid-template-columns: 84px 1fr 50px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="contenedor">
+    <h1>GTA VI<br>en números</h1>
+    <p>El juego más esperado de la década salió el 19 de noviembre de 2026. Estos son los datos del lanzamiento, con la fuente de cada uno.</p>
+  </div>
+</header>
+
+<main class="contenedor">
+
+  <!-- ===== TARJETAS: los datos más importantes ===== -->
+  <h2>Lo más importante</h2>
+  <div class="tarjetas">
+    <div class="tarjeta">
+      <span class="numero">US$ 3.790 M</span>
+      <span class="texto">vendidos en el primer día, según Take-Two (estimación de la empresa).</span>
+    </div>
+    <div class="tarjeta">
+      <span class="numero">≈ 47,8 M</span>
+      <span class="texto">copias vendidas en el fin de semana de lanzamiento (estimación de Sensor Tower).</span>
+    </div>
+    <div class="tarjeta">
+      <span class="numero">212 GB</span>
+      <span class="texto">es lo que pesa la descarga del juego.</span>
+    </div>
+    <div class="tarjeta">
+      <span class="numero">13 años</span>
+      <span class="texto">de espera desde GTA V, que salió en 2013.</span>
+    </div>
+  </div>
+
+  <!-- ===== TABLA: todos los datos con su fuente ===== -->
+  <h2>Tabla de datos</h2>
+  <div class="tabla-caja">
+    <table>
+      <thead>
+        <tr><th>Dato</th><th>Valor</th><th>Fuente</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Fecha de lanzamiento</td><td>19 de noviembre de 2026</td><td><a href="https://www.gamesradar.com/gta-6-guide">GamesRadar</a></td></tr>
+        <tr><td>Plataformas</td><td>PlayStation 5 y Xbox Series X|S (sin versión de PC anunciada)</td><td><a href="https://www.pcgamesn.com/gta-6-release-date">PCGamesN</a></td></tr>
+        <tr><td>Ventas del primer día</td><td>US$ 3.790 millones</td><td><a href="https://variety.com/2026/gaming/news/gta-6-sales-billions-first-day-1236954198/">Variety</a></td></tr>
+        <tr><td>Costo de desarrollo (reportado)</td><td>US$ 1.500 millones</td><td><a href="https://variety.com/2026/gaming/news/gta-6-sales-billions-first-day-1236954198/">Variety</a></td></tr>
+        <tr><td>Copias en el fin de semana (estimación)</td><td>47,8 millones</td><td><a href="https://forbesmiddleeast.com/consumer/entertainment/gta-vi-sold-47-million-copies-by-end-of-launch-weekendand-siphoned-players-from-call-of-duty-fortnite-1">Forbes Middle East (Sensor Tower)</a></td></tr>
+        <tr><td>Copias en PS5 (estimación)</td><td>33,7 millones (75,1 %)</td><td><a href="https://en.gamedaim.com/news/gta-6-45-million-copies-launch-weekend">Gamedaim (Alinea Analytics)</a></td></tr>
+        <tr><td>Copias en Xbox (estimación)</td><td>11,2 millones (24,9 %)</td><td><a href="https://en.gamedaim.com/news/gta-6-45-million-copies-launch-weekend">Gamedaim (Alinea Analytics)</a></td></tr>
+        <tr><td>Peso de la descarga</td><td>212 GB</td><td><a href="https://deadline.com/2026/11/gta6-first-day-sales-4-billion-1237230465/">Deadline</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ===== GRÁFICO: de dónde vinieron las ventas (el ancho de cada barra es el porcentaje) ===== -->
+  <h2>¿Dónde se vendió más?</h2>
+  <div class="grafico">
+    <div class="barra"><span>EE.UU.</span>       <div><div class="relleno" style="width: 32.8%"></div></div><span class="valor">32,8%</span></div>
+    <div class="barra"><span>Francia</span>      <div><div class="relleno" style="width: 9%"></div></div>   <span class="valor">9%</span></div>
+    <div class="barra"><span>Reino Unido</span>  <div><div class="relleno" style="width: 7.3%"></div></div> <span class="valor">7,3%</span></div>
+    <div class="barra"><span>Alemania</span>     <div><div class="relleno" style="width: 5.1%"></div></div> <span class="valor">5,1%</span></div>
+    <div class="barra"><span>China</span>        <div><div class="relleno" style="width: 4.7%"></div></div> <span class="valor">4,7%</span></div>
+    <p class="nota">Porcentaje de copias vendidas por país. Estimación de Alinea Analytics, publicada por
+      <a href="https://www.techpowerup.com/355144/gta-vi-launch-weekend-sees-nearly-45-million-copies-sold">TechPowerUp</a>.</p>
+  </div>
+
+</main>
+
+<footer>
+  <div class="contenedor">
+    <p>Trabajo de Intensificación · E.E.S.T. N°1 «Julio A. Roca», Miramar · 6° 3ª<br>
+    Hecho por: <strong>Lucas Buren</strong> · Datos consultados el 27/11/2026. Las cifras marcadas como estimación no son oficiales.</p>
+  </div>
+</footer>
+
+</body>
+</html>
