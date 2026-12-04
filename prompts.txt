@@ -10,7 +10,7 @@ Nombre: Lucas Buren
 - Dato 2: Copias en el finde semana:42 millones  Fuente: forbes middle east(sensor tower)  ¿Estaba bien? No, la ia me dijo que las copias del primer finde semana fueron de 42 millones, inventigue y al final eran 47,8 millones 
 - Dato 3: Peso de la descarga:212gb Fuente: Deadline ¿Estaba bien? si
 
-3) LOS 3 CAMBIOS QUE HICE A MANO (sin IA)
+3) LOS 3 CAMBIOS QUE HICE A MANO 
 - Cambio 1: Cambié el color rosa (--rosa) por violeta.
 - Cambio 2: Puse mi nombre en el footer.
 - Cambio 3: Agregué una fila nueva en la tabla (Costo de desarrollo US$ 1.500 millones)
